@@ -1,4 +1,4 @@
-"""Interface commune des schémas de signature, utilisée par la blockchain (étape C).
+"""Interface commune des schémas de signature, utilisée par la blockchain .
 
 Toutes les clés et signatures sont des `bytes` :
   ecdsa-secp256k1 : sk 32 octets, pk 33 octets (compressée), signature r||s 64 octets
