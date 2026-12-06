@@ -53,7 +53,7 @@ def sign(seed: bytes, msg: bytes) -> bytes:
 def verify(pk: bytes, msg: bytes, sig: bytes, cofactored: bool = True) -> bool:
     """Vérifie [8][S]B = [8]R + [8][h]A (cofactored) ou [S]B = R + [h]A (sinon).
 
-    ATTENTION : les deux variantes sont permises par la RFC 8032 mais ne sont pas
+    les deux variantes sont permises par la RFC 8032 mais ne sont pas
     équivalentes sur les clés/signatures à composante de torsion (OpenSSL est
     cofactorless). Tous les nœuds d'un réseau doivent utiliser la même règle."""
     if len(pk) != 32 or len(sig) != 64:
